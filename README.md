@@ -1,3 +1,16 @@
+# JWST Data Analysis Workshop – NIRCam/MIRI Imaging
+
+Welcome to the NIRCam/MIRI Imaging course of the JWST Data Analysis Workshop
+
+This repository provides sample scripts, Jupyter notebooks, and instructions for setting up the software environment required for the hands-on sessions.
+
+Additional data analysis scripts and workshop materials will be added to this repository as they become available. Please check this page regularly for updates.
+
+JWSTデータ解析講習会「NIRCam/MIRI Imaging」コースのページへようこそ
+
+本リポジトリでは、ハンズオン実習で使用するサンプルスクリプト、Jupyter Notebook、およびデータ解析に必要な環境の構築方法を提供します。
+
+解析用スクリプトや講習会資料は随時追加・更新していきますので、定期的に本ページをご確認ください。
 
 ### Supported Operating Systems / 対応OS
 
