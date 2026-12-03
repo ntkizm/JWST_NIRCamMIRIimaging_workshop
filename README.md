@@ -1,12 +1,9 @@
 # JWST Data Analysis Workshop – NIRCam/MIRI Imaging
 
-Welcome to the NIRCam/MIRI Imaging course of the JWST Data Analysis Workshop
-
 This repository provides sample scripts, Jupyter notebooks, and instructions for setting up the software environment required for the hands-on sessions.
 
 Additional data analysis scripts and workshop materials will be added to this repository as they become available. Please check this page regularly for updates.
 
-JWSTデータ解析講習会「NIRCam/MIRI Imaging」コースのページへようこそ
 
 本リポジトリでは、ハンズオン実習で使用するサンプルスクリプト、Jupyter Notebook、およびデータ解析に必要な環境の構築方法を提供します。
 
@@ -34,9 +31,9 @@ The workshop materials and sample scripts are intended for use on macOS and Linu
 > 本講習会では、WSL環境に関する限定的な技術サポートを行う予定ですが、すべてのソフトウェアおよびサンプルスクリプトの正常な動作を保証するものではありません。
 >
 > また、WSLの導入には、PCのシステム設定の変更が必要となる場合があります。WSLの導入および利用を希望される方は、ご自身の責任においてインストールや環境構築を行ってください。WSLのインストール、設定および利用に伴って生じたトラブル等について、講習会主催者は責任を負いかねますので、あらかじめご了承ください。
-
+> 
 >If you are using a computer managed by your university or institution, please consult your system administrator before installing WSL.
-
+>
 >所属大学・研究機関等が管理するPCをご利用の場合は、WSLをインストールする前に、所属機関のシステム管理者にご確認ください。
 
 ### Python Environment / Python実行環境
