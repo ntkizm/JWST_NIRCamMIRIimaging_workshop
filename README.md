@@ -5,7 +5,7 @@ This repository provides sample scripts, Jupyter notebooks, and instructions for
 Additional data analysis scripts and workshop materials will be added to this repository as they become available. Please check this page regularly for updates.
 
 
-本リポジトリでは、ハンズオン実習で使用するサンプルスクリプト、Jupyter Notebook、およびデータ解析に必要な環境の構築方法を提供します。
+本リポジトリでは、ハンズオン実習で使用するサンプルスクリプト、Jupyter Notebook、およびデータ解析に必要な環境の構築方法を提供しています。
 
 解析用スクリプトや講習会資料は随時追加・更新していきますので、定期的に本ページをご確認ください。
 
