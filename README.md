@@ -11,11 +11,20 @@ The workshop materials and sample scripts are intended for use on macOS and Linu
 > **Note for Windows users / Windowsをご利用の方へ**
 >
 > Windows users may also set up a Linux environment using [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/install).
-> However, please note that Windows and WSL environments are not officially supported in this workshop.
+>
+> Limited technical support for WSL environments will be available during the workshop. However, we cannot guarantee that all software and sample scripts will work properly in WSL environments.
+>
+> Please note that installing WSL may require changes to your computer's system settings. Participants who choose to install and use WSL should do so at their own risk and responsibility. The workshop organizers cannot be held responsible for any issues arising from its installation, configuration, or use.
 >
 > Windowsをご利用の方は、[Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/ja-jp/windows/wsl/install) を利用することで、Windows上にLinux環境を構築することも可能です。
-> ただし、本講習会ではWindowsおよびWSL環境はサポート対象外となりますので、あらかじめご了承ください。
-> 
+>
+> 本講習会では、WSL環境に関する限定的な技術サポートを行う予定ですが、すべてのソフトウェアおよびサンプルスクリプトの正常な動作を保証するものではありません。
+>
+> また、WSLの導入には、PCのシステム設定の変更が必要となる場合があります。WSLの導入および利用を希望される方は、ご自身の責任においてインストールや環境構築を行ってください。WSLのインストール、設定および利用に伴って生じたトラブル等について、講習会主催者は責任を負いかねますので、あらかじめご了承ください。
+
+>If you are using a computer managed by your university or institution, please consult your system administrator before installing WSL.
+
+>所属大学・研究機関等が管理するPCをご利用の場合は、WSLをインストールする前に、所属機関のシステム管理者にご確認ください。
 
 ### Python Environment / Python実行環境
 
