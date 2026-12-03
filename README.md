@@ -53,3 +53,129 @@ We also recommend installing the following applications for data visualization a
 | [CARTA](https://cartavis.org/) | Image and data cube visualization / 画像・データキューブの表示 |
 | [QFitsView](https://www.mpe.mpg.de/~ott/QFitsView/) | FITS image and spectral data visualization / FITS画像・スペクトルデータの表示 |
 | [TOPCAT](https://www.star.bris.ac.uk/~mbt/topcat/) | Catalog visualization and analysis / カタログの表示・解析 |
+
+
+
+## Installation Instructions / インストール方法
+
+We strongly recommend creating a dedicated Python environment for this workshop to avoid conflicts with existing Python environments and packages.
+
+既存のPython環境やパッケージとの競合を避けるため、本講習会専用のPython仮想環境を作成することを強く推奨します。
+
+The following instructions describe how to create a dedicated environment using `conda` and install the required Python packages using `pip`.
+
+以下では、`conda` を用いて講習会専用の仮想環境を作成し、`pip` を用いて必要なPythonパッケージをインストールする方法を説明します。
+
+### Step 1. Install Miniconda / Minicondaのインストール
+
+If you do not already have Miniconda or Anaconda installed, please install Miniconda by following the official instructions below.
+
+MinicondaまたはAnacondaをインストールしていない方は、以下の公式ページを参照し、Minicondaをインストールしてください。
+
+- [Miniconda Installation Guide](https://www.anaconda.com/docs/getting-started/miniconda/install)
+
+If you already have Miniconda or Anaconda installed, you can skip this step.
+
+すでにMinicondaまたはAnacondaをインストールしている場合は、このステップをスキップしてください。
+
+### Step 2. Create a new Python environment / Python仮想環境の作成
+
+Open a terminal and run the following command to create a new environment named `jwst_workshop` with Python 3.12.
+
+ターミナルを開き、以下のコマンドを実行して、Python 3.12を使用する `jwst_workshop` という名前の仮想環境を作成してください。
+
+```bash
+conda create -n jwst_workshop python=3.12
+```
+
+### Step 3. Activate the environment / 仮想環境の有効化
+
+Activate the newly created environment.
+
+作成した仮想環境を有効化します。
+
+```bash
+conda activate jwst_workshop
+```
+
+After activation, `(jwst_workshop)` should appear at the beginning of your terminal prompt.
+
+仮想環境が有効化されると、ターミナルのプロンプトの先頭に `(jwst_workshop)` と表示されます。
+
+### Step 4. Install the required Python packages / 必要なPythonパッケージのインストール
+
+Make sure that the `jwst_workshop` environment is activated before running the following commands.
+
+`jwst_workshop` 環境が有効化されていることを確認してから、以下のコマンドを実行してください。
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install jwst==3.0.0 jupyter "photutils>=3.0.0" pandas
+```
+
+This may take several minutes, depending on your computer and internet connection.
+
+PCの性能やインターネット接続環境によっては、インストールに数分以上かかる場合があります。
+
+### Step 5. Verify the installation / インストールの確認
+
+Check the Python version.
+
+Pythonのバージョンを確認してください。
+
+```bash
+python --version
+```
+
+Check whether the required Python packages have been successfully installed.
+
+必要なPythonパッケージが正常にインストールされていることを確認してください。
+
+```bash
+python -c "import jwst, jupyter, photutils, pandas; print('All packages imported successfully!')"
+```
+
+Check the installed package versions.
+
+インストールされた各パッケージのバージョンを確認してください。
+
+```bash
+python -c "import jwst; print('jwst:', jwst.__version__)"
+python -c "import photutils; print('photutils:', photutils.__version__)"
+python -c "import pandas; print('pandas:', pandas.__version__)"
+```
+
+### Step 6. Launch Jupyter Notebook / Jupyter Notebookの起動
+
+Navigate to the directory containing the workshop notebooks and launch Jupyter Notebook.
+
+講習会用のNotebookが保存されているディレクトリに移動し、Jupyter Notebookを起動してください。
+
+```bash
+jupyter notebook
+```
+
+Jupyter Notebook should open automatically in your web browser.
+
+Jupyter NotebookがWebブラウザ上で自動的に起動します。
+
+### Step 7. Deactivate the environment / 仮想環境の終了
+
+When you have finished your data analysis, you can deactivate the environment using the following command.
+
+データ解析を終了した後は、以下のコマンドで仮想環境を無効化することができます。
+
+```bash
+conda deactivate
+```
+
+> [!IMPORTANT]
+> Every time you start a new terminal session for the workshop, please activate the `jwst_workshop` environment before running Python or launching Jupyter Notebook.
+>
+> 講習会で使用するために新しくターミナルを開いた際には、PythonやJupyter Notebookを起動する前に、必ず `jwst_workshop` 環境を有効化してください。
+
+```bash
+conda activate jwst_workshop
+jupyter notebook
+```
+
