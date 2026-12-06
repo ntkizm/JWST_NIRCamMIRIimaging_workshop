@@ -30,7 +30,7 @@ Additional data analysis scripts and workshop materials will be added to this re
 - [2. Installation Instructions / インストール方法](#2-installation-instructions--インストール方法)
 - [3. Workshop Materials / 講習会資料](#3-workshop-materials--講習会資料)
 - [4. Useful Links / 参考リンク](#4-useful-links--参考リンク)
-- [5. Disclaimer / 注意事項・免責事項](#4-disclaimer--注意事項・免責事項)
+- [5. Disclaimer / 注意事項・免責事項](#5-disclaimer--注意事項・免責事項)
 
 ---
 
