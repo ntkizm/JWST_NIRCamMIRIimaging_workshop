@@ -38,7 +38,7 @@ The workshop materials and sample scripts are intended for use on macOS and Linu
 >
 >所属大学・研究機関等が管理するPCをご利用の場合は、WSLをインストールする前に、所属機関のシステム管理者にご確認ください。
 
-### Python Environment / Python実行環境
+### 1.2. Python Environment / Python実行環境
 
 **Python version: 3.12 or later (Python >= 3.12)**
 
@@ -53,7 +53,7 @@ The following Python packages are required for the hands-on sessions.
 | `photutils` | >= 3.0.0 | Photometry / 測光 |
 | `pandas` | — | Tabular data handling / 表形式データの処理 |
 
-### Recommended Applications / 推奨アプリケーション
+### 1.3. Recommended Applications / 推奨アプリケーション
 
 We also recommend installing the following applications for data visualization and inspection.
 
@@ -67,8 +67,9 @@ We also recommend installing the following applications for data visualization a
 | [TOPCAT](https://www.star.bris.ac.uk/~mbt/topcat/) | Catalog visualization and analysis / カタログの表示・解析 |
 
 
+---
 
-## Installation Instructions / インストール方法
+## 2. Installation Instructions / インストール方法
 
 We strongly recommend creating a dedicated Python environment for this workshop to avoid conflicts with existing Python environments and packages.
 
