@@ -233,10 +233,14 @@ jupyter notebook
 
 ## 4. Useful Links / 参考リンク
 
-JWST MAST Search:
+-JWST pipeline notebooks:\
+https://github.com/spacetelescope/jwst-pipeline-notebooks
+
+- JWST MAST Search:\
 https://mast.stsci.edu/search/ui/#/jwst
 
-
+- JWST Calibration Reference Data System (CRDS):\
+https://jwst-crds.stsci.edu/
 
 ---
 
