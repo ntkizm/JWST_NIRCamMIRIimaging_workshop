@@ -9,6 +9,17 @@ Additional data analysis scripts and workshop materials will be added to this re
 
 解析用スクリプトや講習会資料は随時追加・更新していきますので、定期的に本ページをご確認ください。
 
+
+> [!IMPORTANT]
+> This repository contains unofficial educational materials prepared specifically for the JWST Data Analysis Workshop. Use of these materials for scientific research is at the user's own risk.
+>
+> This repository will remain publicly available only until December 31, 2026.
+>
+> 本リポジトリはJWSTデータ解析講習会のために独自に作成された非公式の教育用資料です。科学研究への利用は、利用者自身の責任において行ってください。
+>
+> 本リポジトリの公開期間は2026年12月31日までです。
+
+
 ---
 ## Table of Contents / 目次
 
@@ -19,6 +30,7 @@ Additional data analysis scripts and workshop materials will be added to this re
 - [2. Installation Instructions / インストール方法](#2-installation-instructions--インストール方法)
 - [3. Workshop Materials / 講習会資料](#3-workshop-materials--講習会資料)
 - [4. Useful Links / 参考リンク](#4-useful-links--参考リンク)
+- [5. Disclaimer / 注意事項・免責事項](#4-disclaimer--注意事項・免責事項)
 
 ---
 
@@ -220,4 +232,30 @@ jupyter notebook
 ---
 
 ## 4. Useful Links / 参考リンク
+
+---
+
+## 5. Disclaimer / 注意事項・免責事項
+
+The materials, information, and sample scripts provided in this repository have been independently prepared for educational purposes, specifically for the JWST Data Analysis Workshop. They are not official JWST documentation or officially endorsed data analysis procedures.
+
+While reasonable efforts have been made to ensure the accuracy of the materials, no guarantee is provided regarding their accuracy, completeness, reliability, or suitability for scientific research.
+
+When using these materials or sample scripts for actual scientific research, users are responsible for thoroughly understanding the underlying methods, assumptions, and data processing procedures, and for independently verifying the validity of their results. Users are strongly encouraged to consult the [official JWST documentation](https://jwst-docs.stsci.edu/) and the [JWST Pipeline documentation](https://jwst-pipeline.readthedocs.io/).
+
+All materials are provided as is and are to be used at the user's own risk. Neither the author nor the workshop organizers assume responsibility for any errors, issues, damages, or scientific results arising from the use of these materials.
+
+**Limited availability:** This repository is intended primarily for the workshop and will remain publicly available only until December 31, 2026.
+
+本リポジトリに掲載されている資料、情報、およびサンプルスクリプトは、JWSTデータ解析講習会での教育目的のために独自に作成・整理したものであり、JWSTの公式資料や公式に推奨されたデータ解析手順ではありません。
+
+掲載内容の正確性には十分配慮しておりますが、その正確性、完全性、信頼性、および科学研究への適用可能性を保証するものではありません。
+
+これらの資料やサンプルスクリプトを実際の科学研究に使用する場合は、利用者自身が解析手法、その前提条件、および各データ処理の内容を十分に理解した上で、得られた結果の妥当性を自ら検証してください。また、[JWSTの公式ドキュメント](https://jwst-docs.stsci.edu/) および [JWST Pipelineの公式ドキュメント](https://jwst-pipeline.readthedocs.io/) も併せて参照することを強く推奨します。
+
+本リポジトリの資料は現状のまま提供されるものであり、ご自身の責任においてご利用ください。本資料の利用に起因する誤り、トラブル、損害、および得られた研究結果等について、資料作成者および講習会主催者は一切の責任を負いかねます。
+
+**公開期間について：** 本リポジトリは主に講習会での利用を目的としたものであり、公開期間は2026年12月31日までとします。
+
+---
 
