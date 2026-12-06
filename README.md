@@ -233,7 +233,7 @@ jupyter notebook
 
 ## 4. Useful Links / 参考リンク
 
--JWST pipeline notebooks:\
+- JWST pipeline notebooks:\
 https://github.com/spacetelescope/jwst-pipeline-notebooks
 
 - JWST MAST Search:\
