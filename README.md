@@ -222,7 +222,6 @@ jupyter notebook
 ## 3. Workshop Materials / 講習会資料
 
 ### 3.1. Basic JWST pipeline processing example / JWST Pipelineを用いた基本的なデータ処理例
-#### 3.1.1. Jupyter notebook script
 - English Version
   - [NIRCam Imaging Pipeline Example_EN](./NIRCam_Imaging_pipeline_example_EN.ipynb)
   - [MIRI Imaging Pipeline Example_EN](./MIRI_Imaging_pipeline_example_EN.ipynb)
@@ -232,7 +231,21 @@ jupyter notebook
   
 ### 3.2. CRDS Reference Files (Aperture correction, AB-Vega offset) Inspection
 
-#### 3.2. Source Detection and Photometry
+### 3.3. Source Detection and Photometry
+
+### 3.4. Sample Data
+> [!NOTE]
+> The sample data are hosted on Google Drive due to their large file size.
+> Please download and extract the data before the workshop.
+> Make sure that you have sufficient free disk space.
+>
+> Google Drive may display a warning that the file is too large to scan for viruses.
+>
+> サンプルデータはファイルサイズが大きいため、Google Driveにて配布しています。
+> 講習会開始前にデータのダウンロードおよび解凍を済ませておいてください。
+> また、十分なディスク空き容量を確保してください。
+>
+> Google Driveでは、ファイルサイズが大きいためウイルススキャンを実行できない旨の警告が表示される場合があります。
 
 ---
 
