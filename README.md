@@ -231,6 +231,8 @@ jupyter notebook
   
 ### 3.2. CRDS Reference Files (Aperture correction, AB-Vega offset) Inspection
 
+- [CRDS_Reference_File_Inspection_Example](./JWST_CRDS_Reference_File_Inspection_example.ipynb)
+
 ### 3.3. Source Detection and Photometry
 
 ### 3.4. Sample Data
