@@ -257,12 +257,14 @@ jupyter notebook
 - Sample raw (uncal) data
 
 > [!NOTE]
+> The sample raw  data are also hosted on Google Drive due to their large file size.
 > To reduce the data volume and processing time for the hands-on sessions, only a subset of the original observational data is provided in this repository.
 > - **MIRI Imaging:** Data from four mosaic pointings.
 > - **NIRCam Imaging:** Data from a single mosaic pointing, using Module A only. The original observations also include Module B data, which are not included in the sample dataset.
 > 
 > Please note that the sample data do not cover the entire region of the original observations.
-> 
+>
+> サンプルの生データもファイルサイズが大きいため、Google Driveにて配布しています。
 > ハンズオン実習で使用するデータ容量および処理時間を削減するため、本リポジトリでは元の観測データの一部のみを提供しています。
 > 
 > - **MIRI Imaging：** 4つのモザイクポインティングのデータ
