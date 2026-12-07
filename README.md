@@ -235,19 +235,24 @@ jupyter notebook
 
 ### 3.4. Sample Data
 > [!NOTE]
-> The sample data are hosted on Google Drive due to their large file size.
+> The sample fits data are hosted on Google Drive due to their large file size.
 > Please download and extract the data before the workshop.
 > Make sure that you have sufficient free disk space.
 >
 > Google Drive may display a warning that the file is too large to scan for viruses.
 >
-> サンプルデータはファイルサイズが大きいため、Google Driveにて配布しています。
+> サンプルFitsデータはファイルサイズが大きいため、Google Driveにて配布しています。
 > 講習会開始前にデータのダウンロードおよび解凍を済ませておいてください。
 > また、十分なディスク空き容量を確保してください。
 >
 > Google Driveでは、ファイルサイズが大きいためウイルススキャンを実行できない旨の警告が表示される場合があります。
 
----
+- Sample stage 3 data
+  - [Sample FITS Data (ZIP, ~2 GB)](https://drive.google.com/file/d/1-h1fRuTFKjCxsZjahsetgn-wzU2ZOIhR/view?usp=sharing)
+  - [Sample FITS Data for CARTA (ZIP, ~2 GB)](https://drive.google.com/file/d/1KyF1GqU9p29fboEUAIjark_A7AXN2oIB/view?usp=sharing)
+
+- CRDS Reference Files (Aperture correction, AB-Vega offset)
+  - [Reference file](./CRDS_file.zip)
 
 ## 4. Useful Links / 参考リンク
 
