@@ -254,6 +254,30 @@ jupyter notebook
 >
 > Google Driveでは、ファイルサイズが大きいためウイルススキャンを実行できない旨の警告が表示される場合があります。
 
+- Sample raw (uncal) data
+
+> [!NOTE]
+> To reduce the data volume and processing time for the hands-on sessions, only a subset of the original observational data is provided in this repository.
+> - **MIRI Imaging:** Data from four mosaic pointings.
+> - **NIRCam Imaging:** Data from a single mosaic pointing, using Module A only. The original observations also include Module B data, which are not included in the sample dataset.
+> 
+> Please note that the sample data do not cover the entire region of the original observations.
+> 
+> ハンズオン実習で使用するデータ容量および処理時間を削減するため、本リポジトリでは元の観測データの一部のみを提供しています。
+> 
+> - **MIRI Imaging：** 4つのモザイクポインティングのデータ
+> - **NIRCam Imaging：** 1つのモザイクポインティングのModule Aのデータのみ（実際の観測にはModule Bのデータも含まれていますが、今回のサンプルデータには含めていません。）
+> 
+> 今回配布するサンプルデータは、元の観測領域全体をカバーしていないことにご注意ください。
+> 
+>
+>The sample pipeline scripts are designed to process data from multiple filters in a single run. However, processing all filters may take a considerable amount of time.
+>If you simply wish to test the pipeline or familiarize yourself with the processing procedures, we recommend starting with a single filter.
+>For NIRCam, since observations in the short-wavelength (SW) and long-wavelength (LW) channels are obtained simultaneously, we recommend processing a single SW/LW filter pair for the initial test.
+>
+>今回用意したパイプライン処理用のサンプルスクリプトでは、複数のフィルターのデータを一度に処理できるようになっています。ただし、すべてのフィルターのデータを処理するには、かなりの時間を要する場合があります。
+>パイプラインの動作確認や処理手順の理解を目的とする場合は、まず1つのフィルターのデータのみを用いて実行することを推奨します。
+>ただし、NIRCamでは短波長（SW）チャンネルと長波長（LW）チャンネルの観測が同時に行われるため、最初の動作確認では、SWとLWのフィルター1組（計2フィルター）のデータを処理することを推奨します。
 
 - CRDS Reference Files (Aperture correction, AB-Vega offset)
   - [Reference file](./CRDS_file.zip)
