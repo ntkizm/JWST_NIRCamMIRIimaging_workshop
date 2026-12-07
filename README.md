@@ -221,7 +221,8 @@ jupyter notebook
 
 ## 3. Workshop Materials / 講習会資料
 
-### 3.1. NIRCam/MIRI Imaging
+### 3.1. NIRCam/MIRI Imaging Pipeline Example
+#### 3.1.1. Jupyter notebook script
 - English Version
   - [NIRCam Imaging Pipeline Example_EN](./NIRCam_Imaging_pipeline_example_EN.ipynb)
   - [MIRI Imaging Pipeline Example_EN](./MIRI_Imaging_pipeline_example_EN.ipynb)
@@ -229,9 +230,7 @@ jupyter notebook
   - [NIRCam Imaging Pipeline_Example_JP](./NIRCam_Imaging_pipeline_example_JP.ipynb)
   - [MIRI Imaging Pipeline_Example_JP](./MIRI_Imaging_pipeline_example_JP.ipynb)
   
-#### 3.1.1. Pipeline Processing
-
-#### 3.1.2. Image Visualization
+### 3.2. CRDS Reference Files (Aperture correction, AB-Vega offset) Inspection
 
 #### 3.2. Source Detection and Photometry
 
