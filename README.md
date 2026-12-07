@@ -234,6 +234,11 @@ jupyter notebook
 ### 3.3. Source Detection and Photometry
 
 ### 3.4. Sample Data
+
+- Sample stage 3 data
+  - [Sample FITS Data (ZIP, ~2 GB)](https://drive.google.com/file/d/1-h1fRuTFKjCxsZjahsetgn-wzU2ZOIhR/view?usp=sharing)
+  - [Sample FITS Data for CARTA (ZIP, ~2 GB)](https://drive.google.com/file/d/1KyF1GqU9p29fboEUAIjark_A7AXN2oIB/view?usp=sharing)
+
 > [!NOTE]
 > The sample fits data are hosted on Google Drive due to their large file size.
 > Please download and extract the data before the workshop.
@@ -247,12 +252,21 @@ jupyter notebook
 >
 > Google Driveでは、ファイルサイズが大きいためウイルススキャンを実行できない旨の警告が表示される場合があります。
 
-- Sample stage 3 data
-  - [Sample FITS Data (ZIP, ~2 GB)](https://drive.google.com/file/d/1-h1fRuTFKjCxsZjahsetgn-wzU2ZOIhR/view?usp=sharing)
-  - [Sample FITS Data for CARTA (ZIP, ~2 GB)](https://drive.google.com/file/d/1KyF1GqU9p29fboEUAIjark_A7AXN2oIB/view?usp=sharing)
 
 - CRDS Reference Files (Aperture correction, AB-Vega offset)
   - [Reference file](./CRDS_file.zip)
+
+> [!NOTE]
+> The reference files provided here are intended for visualization and inspection purposes.
+>
+> When running the JWST Pipeline, the required reference files are automatically downloaded by CRDS and stored in the local CRDS cache (e.g., `crds/references/jwst/nircam/` or `crds/references/jwst/miri/`).
+> Therefore, there is no need to download these files separately from this repository.
+>
+> ここに掲載しているReference Fileは、可視化および内容確認用のサンプルです。
+>
+> JWST Pipelineを実行すると、処理に必要なReference FileはCRDSによって自動的にダウンロードされ、ローカルのCRDSキャッシュ（例：`crds/references/jwst/nircam/` または `crds/references/jwst/miri/`）に保存されます。
+> そのため、本リポジトリから別途ダウンロードする必要はありません。
+> 
 
 ## 4. Useful Links / 参考リンク
 
