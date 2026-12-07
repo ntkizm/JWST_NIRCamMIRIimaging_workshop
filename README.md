@@ -221,7 +221,7 @@ jupyter notebook
 
 ## 3. Workshop Materials / 講習会資料
 
-### 3.1. NIRCam/MIRI Imaging Pipeline Example
+### 3.1. Basic JWST pipeline processing example / JWST Pipelineを用いた基本的なデータ処理例
 #### 3.1.1. Jupyter notebook script
 - English Version
   - [NIRCam Imaging Pipeline Example_EN](./NIRCam_Imaging_pipeline_example_EN.ipynb)
