@@ -222,7 +222,13 @@ jupyter notebook
 ## 3. Workshop Materials / 講習会資料
 
 ### 3.1. NIRCam/MIRI Imaging
-
+- English Version
+-- [NIRCam Imaging Pipeline Example_EN](./NIRCam_Imaging_pipeline_example_EN.ipynb)
+-- [MIRI Imaging Pipeline Example_EN](./MIRI_Imaging_pipeline_example_EN.ipynb)
+- 日本語版
+-- [NIRCam Imaging Pipeline_Example_JP](./NIRCam_Imaging_pipeline_example_JP.ipynb)
+-- [MIRI Imaging Pipeline_Example_JP](./MIRI_Imaging_pipeline_example_JP.ipynb)
+  
 #### 3.1.1. Pipeline Processing
 
 #### 3.1.2. Image Visualization
