@@ -233,7 +233,11 @@ jupyter notebook
 
 - [CRDS_Reference_File_Inspection_Example](./JWST_CRDS_Reference_File_Inspection_example.ipynb)
 
-### 3.3. Source Detection and Photometry
+### 3.3. Source Detection, Photometry and Cross-match
+- Source Detection and Photometry
+  - [NIRCam_MIRI_Photometry_SimpleExample](./JWST_NIRCam_MIRI_Photometry_SimpleExample.ipynb)
+- Cross-match and make a Color-Magnitude and/or Color-Color diagram
+  - [Catalog_Crossmatching_Example](./JWST_catalog_crossmatching_example.ipynb)
 
 ### 3.4. Sample Data
 
