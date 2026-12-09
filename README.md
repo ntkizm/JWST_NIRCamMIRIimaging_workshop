@@ -346,5 +346,8 @@ All materials are provided as is and are to be used at the user's own risk. Neit
 
 **公開期間について：** 本リポジトリは主に講習会での利用を目的としたものであり、公開期間は2026年12月31日までとします。
 
+concact adress:
+nizumi923@gmail.com
+
 ---
 
