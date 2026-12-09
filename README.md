@@ -322,6 +322,9 @@ https://jwst-crds.stsci.edu/
 - JWST DQ flag information
 https://jwst-pipeline.readthedocs.io/en/latest/jwst/references_general/references_general.html#data-quality-flags
 
+- NGC634 JWST Imaging paper
+https://iopscience.iop.org/article/10.3847/1538-4357/ad5343/pdf
+
 ---
 
 ## 5. Disclaimer / 注意事項・免責事項
