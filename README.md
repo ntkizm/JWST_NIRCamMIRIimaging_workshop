@@ -319,6 +319,9 @@ https://mast.stsci.edu/search/ui/#/jwst
 - JWST Calibration Reference Data System (CRDS):\
 https://jwst-crds.stsci.edu/
 
+- JWST DQ flag information
+https://jwst-pipeline.readthedocs.io/en/latest/jwst/references_general/references_general.html#data-quality-flags
+
 ---
 
 ## 5. Disclaimer / 注意事項・免責事項
